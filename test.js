@@ -1,1 +1,1 @@
-test
+consol.log test
